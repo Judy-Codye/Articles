@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Articals</title>
+</head>
+<body>
+
+  <h1>ARTICLES TOPICS</h1>
+
+  <div class="nav-buttons">
+    <button onclick="showSection('react')">What is React</button>
+    <button onclick="showSection('spa')">SPA & MPA</button>
+    <button onclick="showSection('frameworks')">Angular vs React vs Vue vs Next.js</button>
+    <button onclick="showSection('library')">Library vs Framework</button>
+    <button onclick="showSection('dom')">DOM vs Virtual DOM</button>
+  </div>
+
+  <!-- React Section -->
+  <div id="react" class="section">
+    <h2>1. What is React?</h2>
+    <p>
+      React is a <strong>JavaScript library</strong> developed by Facebook for building user interfaces.
+      It allows developers to create large web applications that can change data, without reloading the page.
+      React is based on the concept of <strong>components</strong>, which are reusable pieces of UI.
+    </p>
+    <h3>Example Code:</h3>
+    <pre><code>function Hello() {
+  return &lt;h1&gt;Hello, World!&lt;/h1&gt;;
+}</code></pre>
+  </div>
+
+  <!-- SPA vs MPA Section -->
+  <div id="spa" class="section">
+    <h2>2. SPA vs MPA</h2>
+    <p>
+      SPA (Single Page Application) and MPA (Multi Page Application) are two different architectures for building web apps.
+    </p>
+    <table>
+      <tr><th>Feature</th><th>SPA</th><th>MPA</th></tr>
+      <tr><td>Page Loading</td><td>Loads one HTML page, updates content dynamically</td><td>Loads a new HTML page on each request</td></tr>
+      <tr><td>Speed</td><td>Fast after initial load</td><td>Slower due to full page reloads</td></tr>
+      <tr><td>SEO</td><td>Challenging without SSR</td><td>Better SEO support</td></tr>
+      <tr><td>Examples</td><td>Gmail, Facebook</td><td>Amazon, Wikipedia</td></tr>
+    </table>
+  </div>
+
+  <!-- Frameworks Comparison Section -->
+  <div id="frameworks" class="section">
+    <h2>3. Angular vs React vs Vue vs Next.js</h2>
+    <table>
+      <tr>
+        <th>Feature</th>
+        <th>Angular</th>
+        <th>React</th>
+        <th>Vue</th>
+        <th>Next.js</th>
+      </tr>
+      <tr><td>Type</td><td>Framework</td><td>Library</td><td>Framework</td><td>Framework (based on React)</td></tr>
+      <tr><td>Developer</td><td>Google</td><td>Meta (Facebook)</td><td>Evan You</td><td>Vercel</td></tr>
+      <tr><td>Learning Curve</td><td>High</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+      <tr><td>Data Binding</td><td>Two-way</td><td>One-way</td><td>Two-way (optional)</td><td>One-way</td></tr>
+      <tr><td>Best For</td><td>Large-scale apps</td><td>Reusable UI</td><td>Simple apps</td><td>SEO-friendly apps</td></tr>
+    </table>
+  </div>
+
+  <!-- Library vs Framework Section -->
+  <div id="library" class="section">
+    <h2>4. Library vs Framework</h2>
+    <p>
+      The key difference lies in the concept of <strong>Inversion of Control</strong>.<br>
+      With a <strong>library</strong>, you call the code. With a <strong>framework</strong>, the code calls you.
+    </p>
+    <table>
+      <tr><th>Aspect</th><th>Library</th><th>Framework</th></tr>
+      <tr><td>Control</td><td>Developer controls flow</td><td>Framework controls flow</td></tr>
+      <tr><td>Flexibility</td><td>More flexible</td><td>More structured</td></tr>
+      <tr><td>Examples</td><td>React, jQuery</td><td>Angular, Next.js</td></tr>
+    </table>
+  </div>
+
+  <!-- DOM vs Virtual DOM Section -->
+  <div id="dom" class="section">
+    <h2>5. DOM vs Virtual DOM</h2>
+    <p>
+      The <strong>DOM (Document Object Model)</strong> represents the HTML of your page.<br>
+      The <strong>Virtual DOM</strong> is a lightweight copy used by React and Vue to optimize performance.
+    </p>
+    <table>
+      <tr><th>Feature</th><th>DOM</th><th>Virtual DOM</th></tr>
+      <tr><td>Definition</td><td>Browser’s real HTML structure</td><td>In-memory representation</td></tr>
+      <tr><td>Speed</td><td>Slower when updating</td><td>Faster due to diffing</td></tr>
+      <tr><td>Used In</td><td>Vanilla JS, jQuery</td><td>React, Vue</td></tr>
+    </table>
+  </div>
+    
+</body>
+<script src="app.js"></script>
+</html>
